@@ -2,7 +2,8 @@
 
 
 
-# BÀI LÀM PHA 1 
+# BÀI LÀM PHA 1-HACKTHON02
+
 - **Mã đề** 08 
 - **Họ tên:** MAI HUY HOÀNG 
 - **Lớp:** [HN-KS26-CNTT1]
