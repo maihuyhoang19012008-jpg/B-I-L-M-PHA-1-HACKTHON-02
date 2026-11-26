@@ -6,7 +6,7 @@
 - **Mã đề** 08 
 - **Họ tên:** MAI HUY HOÀNG 
 - **Lớp:** [HN-KS26-CNTT1]
-- **Link repository Pha1:** [Điền link sau khi tạo repo]
+- **Link repository Pha1:** [https://github.com/maihuyhoang19012008-jpg/B-I-L-M-PHA-1-HACKTHON-02/edit/main/PHA1.md]
 
 ## 4.1. Bảo vệ dữ liệu và chống ảo giác
 ### a) Ghi chú đã ẩn danh hoá
